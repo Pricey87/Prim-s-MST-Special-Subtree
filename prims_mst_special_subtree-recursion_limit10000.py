@@ -22,6 +22,7 @@ sys.setrecursionlimit(10000)
 def prims(n, edges, start):
     # Write your code here
     # BE VAN ALLITVA AZ ELEJEN - sys.setrecursionlimit(10000)
+    # hasonlo a dijkstra algoritmushoz, csak itt a kozvetlen elerest nezzuk a bevettekhez kepest
     # a bemeneti edges nem adjacency list, csupan eleket jelol
     # adjacency list a bevettek gyorsabb neighbour detecting-je miatt
     szomszedsagi_lista = {i: [] for i in range(1, n + 1)}
@@ -75,3 +76,4 @@ if __name__ == '__main__':
     fptr.write(str(result) + '\n')
 
     fptr.close()
+
